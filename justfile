@@ -27,7 +27,7 @@ check: check-python check-docker check-workflows
 [group('checks')]
 [working-directory('backend')]
 check-python:
-    ruff check .
+    .venv/bin/ruff check .
 
 # Preserves the warning-level gate on every Dockerfile outside node_modules.
 [group('checks')]
